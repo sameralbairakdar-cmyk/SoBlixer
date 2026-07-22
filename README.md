@@ -72,7 +72,14 @@ This tool is intended for legitimate forensic analysis, security research, and d
 •	Always ensure you have proper authorization before analyzing any device
 •	FRP bypass features should only be used on devices you own or have explicit permission to modify
 •	Some features may void device warranty
+
+
+
+
 ________________________________________
+
+
+
 🛠️ Build from Source
 Prerequisites
 •	Visual Studio 2019/2022
@@ -82,14 +89,19 @@ Build Steps
 git clone https://github.com/yourusername/SoBLixer-Tool.git
 cd SoBLixer-Tool
 msbuild SoBLixerTool.csproj /p:Configuration=Release
+
+
 ________________________________________
 📜 License
 This project is licensed under the MIT License - see the LICENSE file for details.
+
 ________________________________________
 🙏 Acknowledgments
 •	Samsung USB Driver Team
 •	Android Open Source Project
 •	Mobile forensic research community
+
+
 ________________________________________
 Made with ❤️ for the mobile security community
 ⭐ Star this repo • 🐛 Report Bug • 💡 Request Feature
