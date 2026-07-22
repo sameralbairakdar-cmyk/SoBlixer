@@ -63,6 +63,9 @@ Documents\SamsungForensicReports\
     ├── diagnostics.txt
     ├── hash_manifest.txt
     └── FORENSIC_REPORT.txt
+
+    <img width="1384" height="902" alt="Screenshot 2026-07-23 004232" src="https://github.com/user-attachments/assets/2d4fe960-0cd5-44db-984f-f390af0dc81a" />
+
 ________________________________________
 ⚠️ Disclaimer
 This tool is intended for legitimate forensic analysis, security research, and device recovery purposes only.
