@@ -14,7 +14,8 @@ Feature	Description
 📊 Forensic Report Generator	Auto-generated reports with chain of custody documentation
 🔌 USB Port Detection	Auto-detect Samsung modem ports with VID/PID scanning
 🛡️ Hash Verification	SHA-256 integrity checks for all extracted artifacts
-________________________________________
+_<img width="1385" height="889" alt="Screenshot 2026-07-23 004224" src="https://github.com/user-attachments/assets/daa70f67-915a-46bd-b2ad-74ad753d4cf6" />
+_______________________________________
 🖥️ Screenshots
 (Screenshots will be added here)
 ________________________________________
